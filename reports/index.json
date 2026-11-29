@@ -9,6 +9,35 @@
   },
   "entries": [
     {
+      "id": "20261128-212019-8f6m",
+      "title": "Vashot",
+      "commanders": [
+        "Vashot"
+      ],
+      "guild": {
+        "id": "3C8FE779-F752-4856-AEBE-6AABE18A6C97",
+        "name": "Nightmares Bane",
+        "tag": "BANE"
+      },
+      "dateStart": "2026-11-29T02:20:19.000Z",
+      "dateEnd": "2026-11-29T03:17:28.346Z",
+      "dateLabel": "11/28/2026, 9:20:19 PM - 11/28/2026, 10:17:28 PM",
+      "url": "https://termolian-oss.github.io/Bite_Logs/?report=20261128-212019-8f6m",
+      "publishedBy": "termolian-oss",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "World vs World",
+            "value": 20,
+            "color": "#64748b"
+          }
+        ],
+        "avgSquadSize": 37,
+        "avgEnemySize": 50
+      }
+    },
+    {
       "id": "20261127-211648-xl5d",
       "title": "Vashot",
       "commanders": [
