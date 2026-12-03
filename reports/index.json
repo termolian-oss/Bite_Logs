@@ -5,9 +5,45 @@
   "glassSurfaces": false,
   "generator": {
     "app": "axibridge",
-    "version": "3.25.0"
+    "version": "3.25.2"
   },
   "entries": [
+    {
+      "id": "20261202-202112-1tct",
+      "title": "Papa Akram, Pycachu, R A D E E",
+      "commanders": [
+        "Papa Akram",
+        "Pycachu",
+        "R A D E E"
+      ],
+      "guild": {
+        "id": "9F02DC40-A030-ED11-81AC-95DFE50946EB",
+        "name": "Wölves Of Wär",
+        "tag": "PACK"
+      },
+      "dateStart": "2026-12-03T01:21:12.000Z",
+      "dateEnd": "2026-12-03T02:26:23.139Z",
+      "dateLabel": "12/2/2026, 8:21:12 PM - 12/2/2026, 9:26:23 PM",
+      "url": "https://termolian-oss.github.io/Bite_Logs/?report=20261202-202112-1tct",
+      "publishedBy": "termolian-oss",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "World vs World",
+            "value": 13,
+            "color": "#64748b"
+          },
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 9,
+            "color": "#ffffff"
+          }
+        ],
+        "avgSquadSize": 36,
+        "avgEnemySize": 47
+      }
+    },
     {
       "id": "20261201-213630-9q9w",
       "title": "Vashot",
