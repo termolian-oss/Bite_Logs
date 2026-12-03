@@ -9,6 +9,37 @@
   },
   "entries": [
     {
+      "id": "20261202-211102-msp8",
+      "title": "Papa Akram, Pycachu, R A D E E",
+      "commanders": [
+        "Papa Akram",
+        "Pycachu",
+        "R A D E E"
+      ],
+      "guild": {
+        "id": "95708762-3C54-F011-81AC-95DFE50946EB",
+        "name": "Hazardous Guild",
+        "tag": "HZRD"
+      },
+      "dateStart": "2026-12-03T02:11:02.000Z",
+      "dateEnd": "2026-12-03T03:07:18.823Z",
+      "dateLabel": "12/2/2026, 9:11:02 PM - 12/2/2026, 10:07:18 PM",
+      "url": "https://termolian-oss.github.io/Bite_Logs/?report=20261202-211102-msp8",
+      "publishedBy": "termolian-oss",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "World vs World",
+            "value": 13,
+            "color": "#64748b"
+          }
+        ],
+        "avgSquadSize": 44,
+        "avgEnemySize": 54
+      }
+    },
+    {
       "id": "20261202-202112-1tct",
       "title": "Papa Akram, Pycachu, R A D E E",
       "commanders": [
