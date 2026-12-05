@@ -5,9 +5,38 @@
   "glassSurfaces": false,
   "generator": {
     "app": "axibridge",
-    "version": "3.25.2"
+    "version": "3.29.0"
   },
   "entries": [
+    {
+      "id": "20261204-210955-36hr",
+      "title": "Vashot",
+      "commanders": [
+        "Vashot"
+      ],
+      "guild": {
+        "id": "3C8FE779-F752-4856-AEBE-6AABE18A6C97",
+        "name": "Nightmares Bane",
+        "tag": "BANE"
+      },
+      "dateStart": "2026-12-05T02:09:55.000Z",
+      "dateEnd": "2026-12-05T02:58:23.212Z",
+      "dateLabel": "12/4/2026, 9:09:55 PM - 12/4/2026, 9:58:23 PM",
+      "url": "https://termolian-oss.github.io/Bite_Logs/?report=20261204-210955-36hr",
+      "publishedBy": "termolian-oss",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "World vs World",
+            "value": 34,
+            "color": "#64748b"
+          }
+        ],
+        "avgSquadSize": 44,
+        "avgEnemySize": 40
+      }
+    },
     {
       "id": "20261202-211102-msp8",
       "title": "Papa Akram, Pycachu, R A D E E",
