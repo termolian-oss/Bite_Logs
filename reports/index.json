@@ -5,9 +5,43 @@
   "glassSurfaces": false,
   "generator": {
     "app": "axibridge",
-    "version": "3.34.0"
+    "version": "3.35.0"
   },
   "entries": [
+    {
+      "id": "20261207-211009-idoh",
+      "title": "Vashot",
+      "commanders": [
+        "Vashot"
+      ],
+      "guild": {
+        "id": "3C8FE779-F752-4856-AEBE-6AABE18A6C97",
+        "name": "Nightmares Bane",
+        "tag": "BANE"
+      },
+      "dateStart": "2026-12-08T02:10:09.000Z",
+      "dateEnd": "2026-12-08T03:00:47.730Z",
+      "dateLabel": "12/7/2026, 9:10:09 PM - 12/7/2026, 10:00:47 PM",
+      "url": "https://termolian-oss.github.io/Bite_Logs/?report=20261207-211009-idoh",
+      "publishedBy": "termolian-oss",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "World vs World",
+            "value": 19,
+            "color": "#64748b"
+          },
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 8,
+            "color": "#ffffff"
+          }
+        ],
+        "avgSquadSize": 39,
+        "avgEnemySize": 47
+      }
+    },
     {
       "id": "20261205-210949-zowa",
       "title": "Vashot",
